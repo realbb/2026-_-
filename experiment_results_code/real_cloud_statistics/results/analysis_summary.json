@@ -1,0 +1,16 @@
+{
+  "dataset_dir": "C:\\Users\\NSS\\cloud_attack\\0_dataset\\4172871_Sentinel-2 Cloud Mask Catalogue_cloudsen12",
+  "scene_count": 513,
+  "total_pixels": 535820292,
+  "clear_pixels": 246237165,
+  "cloud_pixels": 281726534,
+  "shadow_pixels": 7856593,
+  "scenes_with_cloud": 386,
+  "scenes_with_shadow": 98,
+  "cloud_components_min_area": 17681,
+  "shadow_components_min_area": 15598,
+  "shadow_cloud_pairs": 15598,
+  "samples_per_class_per_scene": 2000,
+  "min_component_area": 25,
+  "edge_radius": 20
+}

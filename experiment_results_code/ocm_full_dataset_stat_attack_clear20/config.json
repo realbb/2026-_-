@@ -1,0 +1,28 @@
+{
+  "dataset_dir": "C:\\Users\\NSS\\cloud_attack\\0_dataset\\4172871_Sentinel-2 Cloud Mask Catalogue_cloudsen12",
+  "stats_dir": "C:\\Users\\NSS\\cloud_attack\\experiments\\fake_cloud_attack\\real_cloud_statistics\\results",
+  "scene_count": 307,
+  "min_clear_percent": 5.0,
+  "cloud_count": 3,
+  "target_clear_fraction": 0.2,
+  "max_clouds": 250,
+  "opacity": 0.92,
+  "patch_size": 1000,
+  "patch_overlap": 300,
+  "band_order": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08",
+    "B8A",
+    "B09",
+    "B10",
+    "B11",
+    "B12"
+  ],
+  "attack": "procedural physical-statistical cloud prior, optional empirical shadow"
+}

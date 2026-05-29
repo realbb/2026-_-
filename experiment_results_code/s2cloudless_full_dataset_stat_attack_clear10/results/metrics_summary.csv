@@ -1,0 +1,3 @@
+scenario,n,mean_delta_clear_pa,mean_delta_cloud_fp,mean_delta_shadow_fp,mean_delta_valid_area_loss,mean_prediction_change_rate,mean_delta_attack_cloud_pred_rate,mean_delta_attack_shadow_pred_rate,mean_attack_cloud_pixels,mean_attack_cloud_clear_fraction,mean_attack_shadow_pixels,mean_generated_clouds
+stats_cloud,307,-0.10256141046841133,0.10256141046841133,,0.10256141046841133,0.07738182195090282,0.8657408850237214,,87386.07491856678,0.11071908930301654,0.0,10.335504885993485
+stats_cloud_shadow,307,-0.09636421003767273,0.09636421003767273,,0.09636421003767273,0.07447488962865158,0.808557258096193,0.0,87126.09771986971,0.11025120646656232,82973.14657980455,10.322475570032573
